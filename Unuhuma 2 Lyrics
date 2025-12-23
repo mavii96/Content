@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+import time
+import sys
+
+
+def type_lyric(line, speed=0.18):
+    """Print each word slowly, like typing effect"""
+    for word in line.split():
+        for char in word:
+            print(char, end='', flush=True)
+            time.sleep(speed / 2)  # smaller delay between letters
+        print(' ', end='', flush=True)
+        time.sleep(speed)
+    print()  
+
+print("Music Credit to : Tehan Perera")
+print("Code by Mavii")
+print("\nUnuhuma 2 Lyrics 🎶:")
+
+def print_lyrics():
+    lyrics = [
+        "Sansun Sithin",
+        "Pera Maga Himi Balan",
+        "Mage RanaHansi Eedo Kiyaaa........",
+        "Dewlowa Idan Nuba Mata Atha Wanam ",
+        "Mage Pathiniyani Adareinee Maaaa.......🎶",
+        
+       
+    ]
+
+    delays = [1.4,1,3.2,1.8,4]
+    
+    time.sleep(1.5)
+
+    for i, line in enumerate(lyrics):
+        type_lyric(line)
+        time.sleep(delays[i])
+
+print_lyrics()
