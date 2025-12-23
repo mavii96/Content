@@ -1,0 +1,39 @@
+# -*- coding: utf-8 -*-
+import time
+import sys
+
+
+def type_lyric(line, speed=0.14):
+    """Print each word slowly, like typing effect"""
+    for word in line.split():
+        for char in word:
+            print(char, end='', flush=True)
+            time.sleep(speed / 2)  # smaller delay between letters
+        print(' ', end='', flush=True)
+        time.sleep(speed)
+    print()  
+
+print("Music Credit to : Smokiyo")
+print("Code by Mavii")
+print("\nSavaari Lyrics 🎶:")
+
+def print_lyrics():
+    lyrics = [
+        "Saraagi Mage Adare Onaa ",
+        "Sansari Rathi Neth Walin Welena",
+        "Sawarii Mage Adaree Yanaa",
+        "Man Ennam Sadaa",
+        "Man Ennam Sadaaaaa.........",
+        
+       
+    ]
+
+    delays = [1.3,1,0.5,0.4,5]  
+    
+    time.sleep(1.5)
+
+    for i, line in enumerate(lyrics):
+        type_lyric(line)
+        time.sleep(delays[i])
+
+print_lyrics()\
